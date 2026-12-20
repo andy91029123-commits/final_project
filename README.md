@@ -6,6 +6,17 @@
 
 ---
 
+## 線上互動式儀表板 (Streamlit Cloud)
+
+- **線上網址**：待補（於 [share.streamlit.io](https://share.streamlit.io/) 完成部署後填入 `https://<your-app>.streamlit.app`）
+- **部署設定**：
+  - **Repository**：`andy91029123-commits/final_project`
+  - **Branch**：`main`
+  - **Main file path**：`專題/bike_rental_app.py`
+  - **Python version（Advanced settings）**：建議選擇 `3.12` 或 `3.13`
+
+---
+
 ## 專題展示影片 (YouTube)
 
 - **影片連結**：待補（尚未上傳）
@@ -34,16 +45,19 @@
 ## 資料夾結構
 
 ```text
-專題/
-├── README.md                              # 本專案說明文件
-├── launch_streamlit.bat                   # Windows 一鍵啟動 Streamlit 儀表板批次檔
-├── bike_rental_app.py                     # Streamlit 互動式單車租借營收分析與預測平台主程式
-├── bike_rental_revenue_ml.ipynb           # 機器學習分析、雙情境比較與天氣預測實戰 Notebook
-├── weather_api_forecast.ipynb             # Open-Meteo 氣象 API 串接與未來一週預測示範 Notebook
-├── titanic_practice.ipynb                 # 機器學習探索與資料切分參考練習 Notebook
-├── 09鄭偉呈.pptx                          # 期末專題簡報（共 26 頁）
-├── 一頁式簡介_09鄭偉呈.png                 # 專題一頁式簡介圖卡
-└── 租車站每日租借統計_精修版_完整版.csv     # 2026/1/1–2026/9/30 河濱租借與氣象觀測資料集
+final_project/
+├── requirements.txt                         # Streamlit Community Cloud 部署用相依套件清單
+├── .streamlit/config.toml                   # Streamlit 主題配色與伺服器設定
+├── README.md                                # 本專案說明文件
+└── 專題/
+    ├── launch_streamlit.bat                 # Windows 一鍵啟動 Streamlit 儀表板批次檔
+    ├── bike_rental_app.py                   # Streamlit 互動式單車租借營收分析與預測平台主程式
+    ├── bike_rental_revenue_ml.ipynb         # 機器學習分析、雙情境比較與天氣預測實戰 Notebook
+    ├── weather_api_forecast.ipynb           # Open-Meteo 氣象 API 串接與未來一週預測示範 Notebook
+    ├── titanic_practice.ipynb               # 機器學習探索與資料切分參考練習 Notebook
+    ├── 09鄭偉呈.pptx                        # 期末專題簡報（共 26 頁）
+    ├── 一頁式簡介_09鄭偉呈.png               # 專題一頁式簡介圖卡
+    └── 租車站每日租借統計_精修版_完整版.csv   # 2026/1/1–2026/9/30 河濱租借與氣象觀測資料集
 ```
 
 ### 檔案說明一覽
