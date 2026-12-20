@@ -8,7 +8,7 @@
 
 ## 線上互動式儀表板 (Streamlit Cloud)
 
-- **線上網址**：待補（於 [share.streamlit.io](https://share.streamlit.io/) 完成部署後填入 `https://<your-app>.streamlit.app`）
+- **線上網址**：[https://andy91029123-commits-final-project-bike-rental-app-x0nxqu.streamlit.app/](https://andy91029123-commits-final-project-bike-rental-app-x0nxqu.streamlit.app/)
 - **部署設定**：
   - **Repository**：`andy91029123-commits/final_project`
   - **Branch**：`main`
